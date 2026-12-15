@@ -15,3 +15,38 @@ export const hero = {
 
 // Replace this URL with the salon's confirmed WhatsApp link before launch.
 export const bookingPlaceholderUrl = 'https://wa.me/'
+
+export const services = [
+  {
+    name: 'Hair Styling',
+    description:
+      'Beautiful hairstyles and styling experiences tailored to your look.',
+    imageUrl:
+      'https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=900&q=85',
+    imageAlt: 'Demonstration image of a stylist working on beautifully styled hair',
+  },
+  {
+    name: 'Nails & Manicure',
+    description:
+      'Give your hands and nails the attention they deserve.',
+    imageUrl:
+      'https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=900&q=85',
+    imageAlt: 'Demonstration image of a manicure in a beauty salon',
+  },
+  {
+    name: 'Makeup',
+    description:
+      'Beauty looks for special occasions, celebrations and everyday confidence.',
+    imageUrl:
+      'https://images.unsplash.com/photo-1526045478516-99145907023c?auto=format&fit=crop&w=900&q=85',
+    imageAlt: 'Demonstration image of makeup application',
+  },
+  {
+    name: 'Beauty Treatments',
+    description:
+      'Relax, refresh and enjoy a little time dedicated to yourself.',
+    imageUrl:
+      'https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=900&q=85',
+    imageAlt: 'Demonstration image of a relaxing facial beauty treatment',
+  },
+]

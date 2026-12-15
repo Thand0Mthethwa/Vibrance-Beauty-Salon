@@ -1,5 +1,6 @@
 import Navbar from './components/Navbar'
 import Hero from './sections/Hero'
+import Services from './sections/Services'
 
 function App() {
   return (
@@ -8,9 +9,9 @@ function App() {
 
       <main id="home">
         <Hero />
+        <Services />
       </main>
 
-      <div id="services" className="h-px scroll-mt-20" aria-hidden="true" />
       <div id="gallery" className="h-px scroll-mt-20" aria-hidden="true" />
       <div id="about" className="h-px scroll-mt-20" aria-hidden="true" />
       <div id="contact" className="h-px scroll-mt-20" aria-hidden="true" />
